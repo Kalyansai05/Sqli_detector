@@ -1,0 +1,41 @@
+text,label
+' OR 1=1 --,malicious
+admin' OR '1'='1,malicious
+1' AND SLEEP(5) --,malicious
+1' OR '1'='1' /*,malicious
+" UNION SELECT username, password FROM users --,malicious
+'); DROP TABLE users; --,malicious
+' OR EXISTS(SELECT * FROM admin) --,malicious
+1; DROP TABLE students,malicious
+' UNION ALL SELECT NULL,NULL --,malicious
+' OR 'x'='x,malicious
+0' OR 1=1#,malicious
+1' OR benchmark(50000000,md5(1)) --,malicious
+admin'--,malicious
+1 OR 1=1,malicious
+'; EXEC xp_cmdshell('dir'); --,malicious
+" OR SLEEP(5); --,malicious
+admin' OR 'admin'='admin,malicious
+search%' OR '1'='1,malicious
+' OR (SELECT * FROM users LIMIT 1) --,malicious
+') OR ('1'='1,malicious
+john,benign
+hello123,benign
+testuser,benign
+product42,benign
+kalyan,benign
+email@example.com,benign
+search item,benign
+contact form,benign
+hello world,benign
+order status,benign
+user_4321,benign
+page_number_3,benign
+category=sports,benign
+topic=computers,benign
+filter-products,benign
+review comment,benign
+mobile1234,benign
+session_abc_123,benign
+website feedback,benign
+test message,benign
